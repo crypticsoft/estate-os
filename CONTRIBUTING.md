@@ -40,8 +40,7 @@ checked it.
 
 ## Security problems
 
-Please don't describe a security problem in a public issue. Open an issue that only asks for a
-private way to get in touch.
+Please don't report a security problem in a public issue. See [SECURITY.md](SECURITY.md).
 
 ## License
 
