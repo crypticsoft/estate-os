@@ -1,3 +1,4 @@
+import { appPath } from "@agent-native/core/client/api-path";
 import { IconArrowBarToLeft, IconBook2, IconCalendar, IconHome, IconInbox, IconLayoutSidebarLeftCollapse, IconSettings, IconSun, IconUsers } from "@tabler/icons-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
@@ -72,14 +73,9 @@ export function Layout({ children }: { children: ReactNode }) {
 
 const FOLD = "flex size-8 shrink-0 items-center justify-center rounded-md border border-border text-muted-foreground hover:bg-sidebar-accent hover:text-foreground";
 
-/** The mark: a house drawn in one orange line. */
+/** The mark: the Estate OS house. */
 function Logo() {
-  return (
-    <svg viewBox="0 0 24 24" className="size-7 shrink-0 text-orange-600 dark:text-orange-400" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <path d="M3.5 10.5 12 3.5l8.5 7V19a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19Z" />
-      <path d="M9 20.5v-6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6" />
-    </svg>
-  );
+  return <img src={appPath("/estate-os-logo.png")} alt="" className="size-8 shrink-0" />;
 }
 
 function Navigation() {
