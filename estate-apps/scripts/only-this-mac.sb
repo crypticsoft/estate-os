@@ -1,0 +1,6 @@
+; Lets a program talk only to this Mac. Used by scripts/offline.sh.
+(version 1)
+(allow default)
+(deny network-outbound (remote ip "*:*"))
+(allow network-outbound (remote ip "localhost:*"))
+(allow network-outbound (remote unix-socket))

@@ -1,0 +1,1 @@
+ALTER TABLE "estate"."assets" ADD COLUMN "template" text;
