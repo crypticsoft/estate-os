@@ -66,7 +66,7 @@ importers:
     dependencies:
       '@agent-native/core':
         specifier: 0.248.0
-        version: 0.248.0(e8bd23f2f33ffa45f2b7a553907e1188)
+        version: 0.248.0(f367fb1c829764b85f9318753d46c444)
       drizzle-orm:
         specifier: 0.45.4
         version: 0.45.4(@electric-sql/pglite@0.5.17)(@neondatabase/serverless@1.2.2)(@opentelemetry/api@1.10.0)(kysely@0.29.10)(postgres@3.4.11)
@@ -94,13 +94,13 @@ importers:
         version: 0.248.0
       '@agent-native/core':
         specifier: 0.248.0
-        version: 0.248.0(4918ed2032c81b94bd1b08b2a14abb23)
+        version: 0.248.0(bf9945f91ec592a1695542e244afb4ce)
       '@agent-native/otel':
         specifier: 0.1.72
-        version: 0.1.72(@agent-native/core@0.248.0(4918ed2032c81b94bd1b08b2a14abb23))
+        version: 0.1.72(@agent-native/core@0.248.0(bf9945f91ec592a1695542e244afb4ce))
       '@agent-native/toolkit':
         specifier: 0.248.0
-        version: 0.248.0(8466b7c0c4cdfd74d5e7861458fceda9)
+        version: 0.248.0(45889021bef0330e38db67efafcadba0)
       '@ai-sdk/anthropic':
         specifier: 3.0.150
         version: 3.0.150(zod@4.6.7)
@@ -117,8 +117,8 @@ importers:
         specifier: 3.0.86
         version: 3.0.86(zod@4.6.7)
       '@ai-sdk/openai':
-        specifier: 3.0.151
-        version: 3.0.151(zod@4.6.7)
+        specifier: 4.0.145
+        version: 4.0.145(zod@4.6.7)
       '@electric-sql/pglite':
         specifier: 0.5.17
         version: 0.5.17
@@ -622,14 +622,8 @@ packages:
     peerDependencies:
       zod: 4.6.7
 
-  '@ai-sdk/openai@3.0.151':
-    resolution: {integrity: sha512-2pwqKEUkPGFBiz3jrHX/9fL3bEPEC1iO8Eh3V1NKlyHfFqO/wlqjX76Pcao/63McfEc1PeNx/VwHqdD65cndnA==}
-    engines: {node: '>=18'}
-    peerDependencies:
-      zod: 4.6.7
-
-  '@ai-sdk/openai@4.0.70':
-    resolution: {integrity: sha512-D2JjGOPnn67HYqMn/22/xtel0Gdz/0jSwe6Ig7HMa0piGmAekBfg71vAmFwx3GN9PZPKB+JUIpuzTASRLUBVKw==}
+  '@ai-sdk/openai@4.0.145':
+    resolution: {integrity: sha512-NpNdxt0+71Uo/AvRG0rjmybTO73aj6G8Lo1RQDqjq6sRKSECsxIfqExPNifAuqTNFMwBWqU67kI4hBiBSOSofA==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: 4.6.7
@@ -652,6 +646,12 @@ packages:
     peerDependencies:
       zod: 4.6.7
 
+  '@ai-sdk/provider-utils@5.0.99':
+    resolution: {integrity: sha512-ipq+05Rc8X9CrtCHGBi/t9HUs6BQpW7rlAKp9ddCuJufNufdcbO7adsywg/FUswF0mzap+sGDrdls1K0PoYMlg==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: 4.6.7
+
   '@ai-sdk/provider@3.0.15':
     resolution: {integrity: sha512-XeZW1CcDF2GMbH4wejW6xBRI2QCOgnkVYUnxoeDadB1mf85riL2bMUeDoh+6gJ/r4mjNfzUPW8OjLjvwTP0u1Q==}
     engines: {node: '>=18'}
@@ -662,6 +662,10 @@ packages:
 
   '@ai-sdk/provider@4.0.17':
     resolution: {integrity: sha512-VYMBxIQdcHqbIf1j+YZlI9Ati6LZ4wJe0GGd4z4a5H/KxTggjeOiyaVYTnfF7LHZK5jMQ+rofmzz4QPqf++NUw==}
+    engines: {node: '>=22'}
+
+  '@ai-sdk/provider@4.0.43':
+    resolution: {integrity: sha512-DjOYOdZ3dzi5aexmgNpea2TXVOCFqgnfpMmOovSzo8QOXwVLHI4PiG6Xm6YPL283bcPzJ/lfv1QTtdD0HnzTmg==}
     engines: {node: '>=22'}
 
   '@alcalzone/ansi-tokenize@0.2.5':
@@ -4167,8 +4171,8 @@ packages:
     resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
     engines: {node: '>=0.8.x'}
 
-  eventsource-parser@3.1.1:
-    resolution: {integrity: sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ==}
+  eventsource-parser@3.1.2:
+    resolution: {integrity: sha512-/5t4SYyW9BKNYLq0xUpyZlEILwcKHo60oz4fQWIUuLiWuP1rCOfEj+yKX2Yby2dgwFW+Uz3mGPN+VUKIXq+FYA==}
     engines: {node: '>=18.0.0'}
 
   eventsource@3.0.7:
@@ -5913,7 +5917,7 @@ snapshots:
       '@ag-ui/core': 0.0.59
       '@noble/hashes': 2.5.1
 
-  '@agent-native/core@0.248.0(4918ed2032c81b94bd1b08b2a14abb23)':
+  '@agent-native/core@0.248.0(bf9945f91ec592a1695542e244afb4ce)':
     dependencies:
       '@agent-native/actions': 0.1.25(@tanstack/react-query@5.108.10(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@25.9.13)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(zod@4.6.7)
       '@agent-native/agentkit': 0.248.0
@@ -5982,7 +5986,7 @@ snapshots:
       '@ai-sdk/google': 3.0.156(zod@4.6.7)
       '@ai-sdk/groq': 3.0.86(zod@4.6.7)
       '@ai-sdk/mistral': 3.0.86(zod@4.6.7)
-      '@ai-sdk/openai': 3.0.151(zod@4.6.7)
+      '@ai-sdk/openai': 4.0.145(zod@4.6.7)
       '@electric-sql/pglite': 0.5.17
       '@openrouter/ai-sdk-provider': 2.10.0(ai@6.0.258(zod@4.6.7))(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
@@ -6052,7 +6056,7 @@ snapshots:
       - vitest
       - vue
 
-  '@agent-native/core@0.248.0(e8bd23f2f33ffa45f2b7a553907e1188)':
+  '@agent-native/core@0.248.0(f367fb1c829764b85f9318753d46c444)':
     dependencies:
       '@agent-native/actions': 0.1.25(@tanstack/react-query@5.108.10(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@25.9.13)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(zod@4.6.7)
       '@agent-native/agentkit': 0.248.0
@@ -6121,7 +6125,7 @@ snapshots:
       '@ai-sdk/google': 3.0.156(zod@4.6.7)
       '@ai-sdk/groq': 3.0.86(zod@4.6.7)
       '@ai-sdk/mistral': 3.0.86(zod@4.6.7)
-      '@ai-sdk/openai': 4.0.70(zod@4.6.7)
+      '@ai-sdk/openai': 4.0.145(zod@4.6.7)
       '@electric-sql/pglite': 0.5.17
       '@openrouter/ai-sdk-provider': 3.1.0(ai@7.0.106(zod@4.6.7))(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
@@ -6196,9 +6200,9 @@ snapshots:
       '@radix-ui/colors': 3.0.0
       colorjs.io: 0.7.1
 
-  '@agent-native/otel@0.1.72(@agent-native/core@0.248.0(4918ed2032c81b94bd1b08b2a14abb23))':
+  '@agent-native/otel@0.1.72(@agent-native/core@0.248.0(bf9945f91ec592a1695542e244afb4ce))':
     dependencies:
-      '@agent-native/core': 0.248.0(4918ed2032c81b94bd1b08b2a14abb23)
+      '@agent-native/core': 0.248.0(bf9945f91ec592a1695542e244afb4ce)
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/context-async-hooks': 2.12.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/exporter-metrics-otlp-proto': 0.222.0(@opentelemetry/api@1.10.0)
@@ -6209,7 +6213,7 @@ snapshots:
 
   '@agent-native/recap-cli@0.5.136': {}
 
-  '@agent-native/toolkit@0.248.0(8466b7c0c4cdfd74d5e7861458fceda9)':
+  '@agent-native/toolkit@0.248.0(45889021bef0330e38db67efafcadba0)':
     dependencies:
       '@agent-native/agentkit': 0.248.0
       '@agent-native/design-system': 0.248.0
@@ -6317,7 +6321,7 @@ snapshots:
       yjs: 13.6.33
       zod: 4.6.7
     optionalDependencies:
-      '@agent-native/core': 0.248.0(4918ed2032c81b94bd1b08b2a14abb23)
+      '@agent-native/core': 0.248.0(bf9945f91ec592a1695542e244afb4ce)
       '@xterm/addon-fit': 0.11.0
       '@xterm/addon-web-links': 0.12.0
       '@xterm/xterm': 6.0.0
@@ -6409,24 +6413,17 @@ snapshots:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/openai@3.0.151(zod@4.6.7)':
+  '@ai-sdk/openai@4.0.145(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 3.0.19
-      '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.43
+      '@ai-sdk/provider-utils': 5.0.99(zod@4.6.7)
       zod: 4.6.7
-
-  '@ai-sdk/openai@4.0.70(zod@4.6.7)':
-    dependencies:
-      '@ai-sdk/provider': 4.0.17
-      '@ai-sdk/provider-utils': 5.0.44(zod@4.6.7)
-      zod: 4.6.7
-    optional: true
 
   '@ai-sdk/provider-utils@4.0.46(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.15
       '@standard-schema/spec': 1.1.0
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
       undici: 6.29.2
       zod: 4.6.7
 
@@ -6434,7 +6431,7 @@ snapshots:
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@standard-schema/spec': 1.1.0
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
       undici: 6.29.2
       zod: 4.6.7
 
@@ -6443,10 +6440,18 @@ snapshots:
       '@ai-sdk/provider': 4.0.17
       '@standard-schema/spec': 1.1.0
       '@workflow/serde': 4.1.0
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
       undici: 7.30.5
       zod: 4.6.7
     optional: true
+
+  '@ai-sdk/provider-utils@5.0.99(zod@4.6.7)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.43
+      '@standard-schema/spec': 1.1.0
+      '@workflow/serde': 4.1.0
+      eventsource-parser: 3.1.2
+      zod: 4.6.7
 
   '@ai-sdk/provider@3.0.15':
     dependencies:
@@ -6460,6 +6465,10 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
     optional: true
+
+  '@ai-sdk/provider@4.0.43':
+    dependencies:
+      json-schema: 0.4.0
 
   '@alcalzone/ansi-tokenize@0.2.5':
     dependencies:
@@ -6694,29 +6703,29 @@ snapshots:
     optionalDependencies:
       drizzle-orm: 0.45.4(@electric-sql/pglite@0.5.17)(@neondatabase/serverless@1.2.2)(@opentelemetry/api@1.10.0)(kysely@0.29.10)(postgres@3.4.11)
 
-  '@better-auth/kysely-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(kysely@0.29.10)':
+  '@better-auth/kysely-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(kysely@0.29.10)':
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
     optionalDependencies:
       kysely: 0.29.10
 
-  '@better-auth/memory-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
+  '@better-auth/memory-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
 
-  '@better-auth/mongo-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
+  '@better-auth/mongo-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
 
-  '@better-auth/prisma-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
+  '@better-auth/prisma-adapter@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)':
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
 
-  '@better-auth/telemetry@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)':
+  '@better-auth/telemetry@1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)':
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
@@ -7021,7 +7030,7 @@ snapshots:
       '@modelcontextprotocol/core': 2.4.0
       cross-spawn: 7.0.6
       eventsource: 3.0.7
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
       jose: 6.3.1
       pkce-challenge: 5.0.2
       zod: 4.6.7
@@ -8970,8 +8979,7 @@ snapshots:
 
   '@webgpu/types@0.1.74': {}
 
-  '@workflow/serde@4.1.0':
-    optional: true
+  '@workflow/serde@4.1.0': {}
 
   '@xterm/addon-fit@0.11.0': {}
 
@@ -9094,11 +9102,11 @@ snapshots:
     dependencies:
       '@better-auth/core': 1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/drizzle-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(drizzle-orm@0.45.4(@electric-sql/pglite@0.5.17)(@neondatabase/serverless@1.2.2)(@opentelemetry/api@1.10.0)(kysely@0.29.10)(postgres@3.4.11))
-      '@better-auth/kysely-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(kysely@0.29.10)
-      '@better-auth/memory-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
-      '@better-auth/mongo-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
-      '@better-auth/prisma-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
-      '@better-auth/telemetry': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)
+      '@better-auth/kysely-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(kysely@0.29.10)
+      '@better-auth/memory-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
+      '@better-auth/mongo-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
+      '@better-auth/prisma-adapter': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
+      '@better-auth/telemetry': 1.7.6(@better-auth/core@1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.10.0)(better-call@1.4.0(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)
       '@better-auth/utils': 0.4.2
       '@better-fetch/fetch': 1.3.2
       '@noble/ciphers': 2.5.0
@@ -9554,11 +9562,11 @@ snapshots:
 
   events@3.3.0: {}
 
-  eventsource-parser@3.1.1: {}
+  eventsource-parser@3.1.2: {}
 
   eventsource@3.0.7:
     dependencies:
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
 
   exit-hook@5.1.0: {}
 
